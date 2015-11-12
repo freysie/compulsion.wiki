@@ -1,1 +1,1 @@
-Welcome to the compulsion wiki!
+[[Hello brave traveler! ʘ‿ʘ|Status]]
